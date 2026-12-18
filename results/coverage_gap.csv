@@ -1,0 +1,5 @@
+scroll,level,volume,prediction,predicted_voxels,outside_scan,outside_fraction,blocks_with_any_prediction,blocks_entirely_outside
+PHerc0175A,3,PHerc0175A/volumes/20250521115057-8.640um-1.2m-116keV-masked.zarr/3,PHerc0175A/representations/predictions/surfaces/20250521115057-surface-20260413222639-surface-m7-L0-th0.2.zarr/3,236843413,120118564,0.50716,247,39
+PHerc0332,3,PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr/5,PHerc0332/representations/predictions/surfaces/20251211183505-surface-20260413222639-surface-m7-L2-th0.2.zarr/3,35356044,24677997,0.69799,50,8
+PHerc0500P2,3,PHerc0500P2/volumes/20250526151718-2.215um-0.4m-111keV-masked.zarr/5,PHerc0500P2/representations/predictions/surfaces/20250526151718-surface-20260413222639-surface-m7-L2-th0.2.zarr/3,18018164,15337836,0.85124,22,4
+PHerc1545,3,PHerc1545/volumes/20250821151648-9.362um-1.2m-113keV-masked.zarr/3,PHerc1545/representations/predictions/surfaces/20250821151648-surface-20260413222639-surface-m7-L0-th0.2.zarr/3,208568073,107057356,0.5133,201,40

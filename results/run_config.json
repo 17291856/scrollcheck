@@ -1,0 +1,18 @@
+{
+  "scroll": "PHerc0332",
+  "volume": "PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr/2",
+  "prediction": "PHerc0332/representations/predictions/surfaces/20251211183505-surface-20260413222639-surface-m7-L2-th0.2.zarr/0",
+  "voxel_um": 9.596,
+  "crops": "",
+  "crops_file": "results/crops.json",
+  "legacy_crops": false,
+  "size": 192,
+  "radius": 6,
+  "block": 48,
+  "ev_threshold": 0.4,
+  "support_threshold": 0.4,
+  "sample_limit": 120000,
+  "methods": "intensity,structure,plate-single,plate-multi",
+  "suffix": "",
+  "figures": true
+}

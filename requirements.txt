@@ -1,0 +1,9 @@
+# Hard requirement. Everything in scrollcheck/ runs on CPU with numpy alone.
+numpy>=1.24
+
+# Needed only to read the blosc-compressed prediction arrays.
+# The scan volumes themselves are stored uncompressed and need nothing.
+numcodecs>=0.12
+
+# Needed only by report.py and the --figures flag.
+matplotlib>=3.7

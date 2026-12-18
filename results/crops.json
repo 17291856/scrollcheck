@@ -1,0 +1,170 @@
+{
+  "PHerc0175A": [
+    {
+      "name": "c0",
+      "origin": [
+        5224,
+        4872,
+        5256
+      ],
+      "coarse_fraction": 0.305,
+      "fraction": 0.3041
+    },
+    {
+      "name": "c1",
+      "origin": [
+        5608,
+        3528,
+        5064
+      ],
+      "coarse_fraction": 0.2917,
+      "fraction": 0.2857
+    },
+    {
+      "name": "c2",
+      "origin": [
+        7144,
+        4872,
+        4296
+      ],
+      "coarse_fraction": 0.2826,
+      "fraction": 0.28
+    },
+    {
+      "name": "c3",
+      "origin": [
+        6568,
+        4488,
+        4488
+      ],
+      "coarse_fraction": 0.2793,
+      "fraction": 0.2738
+    }
+  ],
+  "PHerc0332": [
+    {
+      "name": "c0",
+      "origin": [
+        4776,
+        1968,
+        1008
+      ],
+      "coarse_fraction": 0.3108,
+      "fraction": 0.31
+    },
+    {
+      "name": "c1",
+      "origin": [
+        4200,
+        1968,
+        816
+      ],
+      "coarse_fraction": 0.2856,
+      "fraction": 0.2868
+    },
+    {
+      "name": "c2",
+      "origin": [
+        3240,
+        2736,
+        1776
+      ],
+      "coarse_fraction": 0.2772,
+      "fraction": 0.2787
+    },
+    {
+      "name": "c3",
+      "origin": [
+        3624,
+        2544,
+        2736
+      ],
+      "coarse_fraction": 0.2752,
+      "fraction": 0.2658
+    }
+  ],
+  "PHerc0500P2": [
+    {
+      "name": "c0",
+      "origin": [
+        2360,
+        1896,
+        2088
+      ],
+      "coarse_fraction": 0.2784,
+      "fraction": 0.264
+    },
+    {
+      "name": "c1",
+      "origin": [
+        4088,
+        2280,
+        1320
+      ],
+      "coarse_fraction": 0.2716,
+      "fraction": 0.2766
+    },
+    {
+      "name": "c2",
+      "origin": [
+        3320,
+        2088,
+        1512
+      ],
+      "coarse_fraction": 0.267,
+      "fraction": 0.2673
+    },
+    {
+      "name": "c3",
+      "origin": [
+        4472,
+        2088,
+        3240
+      ],
+      "coarse_fraction": 0.2635,
+      "fraction": 0.2551
+    }
+  ],
+  "PHerc1545": [
+    {
+      "name": "c0",
+      "origin": [
+        9904,
+        2600,
+        2984
+      ],
+      "coarse_fraction": 0.3193,
+      "fraction": 0.3143
+    },
+    {
+      "name": "c1",
+      "origin": [
+        9904,
+        4520,
+        4712
+      ],
+      "coarse_fraction": 0.3189,
+      "fraction": 0.3132
+    },
+    {
+      "name": "c2",
+      "origin": [
+        11248,
+        3752,
+        2600
+      ],
+      "coarse_fraction": 0.3152,
+      "fraction": 0.3188
+    },
+    {
+      "name": "c3",
+      "origin": [
+        9328,
+        4136,
+        4712
+      ],
+      "coarse_fraction": 0.3139,
+      "fraction": 0.3293
+    }
+  ]
+}
